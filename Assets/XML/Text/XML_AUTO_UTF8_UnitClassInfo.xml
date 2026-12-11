@@ -33,6 +33,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Африканский раб:Африканские рабы</Russian>
+		<Hungarian>Afrikai Rabszolga:Afrikai Rabszolga</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_ALLIGATOR</Tag>
@@ -63,6 +64,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Аллигатор</Russian>
+		<Hungarian>Aligátor</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BARLEY</Tag>
@@ -93,6 +95,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ячмень</Russian>
+		<Hungarian>Árpa</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BEAR_BLACK</Tag>
@@ -123,6 +126,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Черный медведь</Russian>
+		<Hungarian>Fekete Medve</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BEAR_POLAR</Tag>
@@ -153,6 +157,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Полярный медведь</Russian>
+		<Hungarian>Jegesmedve</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BEER</Tag>
@@ -183,6 +188,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Пиво</Russian>
+		<Hungarian>Sör</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BIG_COASTAL_SHIP</Tag>
@@ -212,6 +218,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Большой прибрежный корабль:Большие прибрежные корабли</Russian>
+		<Hungarian>Nagy Partmenti Hajó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BISHOP</Tag>
@@ -246,6 +253,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Епископ:Епископы</Russian>
+		<Hungarian>Érsek:Érsek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BLACKSMITH</Tag>
@@ -276,6 +284,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер кузнец:Мастера кузнецы</Russian>
+		<Hungarian>Kovácsmester:Kovácsmester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BREWER</Tag>
@@ -310,6 +319,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер пивовар:Мастера пивовары</Russian>
+		<Hungarian>Sörfőzőmester:Sörfőzőmester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BRIGANTINE</Tag>
@@ -344,6 +354,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Бригантина:Бригантины</Russian>
+		<Hungarian>Brigantin:Brigantin</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SLAVE_CARAVEL</Tag>
@@ -392,6 +403,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Невольничий барк:Невольничьи барки</Russian>
+		<Hungarian>Rabszolgahajó:Rabszolgahajó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BUTCHER</Tag>
@@ -426,6 +438,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер мясник:Мастера мясники</Russian>
+		<Hungarian>Hentesmester:Hentesmester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CANNONS</Tag>
@@ -448,6 +461,7 @@
 		<Italian>Cannoni</Italian>
 		<Spanish>Cañones</Spanish>
 		<Russian>Пушки</Russian>
+		<Hungarian>Ágyú</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CARAVEL</Tag>
@@ -482,6 +496,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Каравелла:Каравеллы</Russian>
+		<Hungarian>Karavella</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_WAR_CARAVEL</Tag>
@@ -550,6 +565,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Каравелла Редонда:Каравеллы Редонды</Russian>
+		<Hungarian>Karavella Redonda:Karavella Redonda</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_NAO</Tag>
@@ -614,6 +630,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер плотник:Мастера плотники</Russian>
+		<Hungarian>Ácsmester:Ácsmester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CARRACK</Tag>
@@ -636,6 +653,7 @@
 		<Italian>Caracca:Caracche</Italian>
 		<Spanish>Carrack:Carracks</Spanish>
 		<Russian>Каракка:Каракки</Russian>
+		<Hungarian>Prérikocsi:Prérikocsi</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CARRIER</Tag>
@@ -658,6 +676,7 @@
 		<Italian>Conestoga:Conestogas</Italian>
 		<Spanish>Conestoga:Conestogas</Spanish>
 		<Russian>Конестогская повозка:Конестогские повозки</Russian>
+		<Hungarian>Prérikocsi:Prérikocsi</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CHRISTIAN_MISSIONARY</Tag>
