@@ -25,6 +25,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Могильники</Russian>
+		<Hungarian>Temetkezési Hely</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ANNOUNCE_BURIAL_GROUNDS</Tag>
@@ -35,6 +36,7 @@
 		<Italian>Hai scoperto quello che sembra un cimitero dei nativi. Vuoi cercare dei tesori?</Italian>
 		<Spanish>Habéis descubierto lo que parecen ser Túmulos funerarios de los Nativos. ¿Queréis buscar tesoros?</Spanish>
 		<Russian>Вы обнаружили место, похожее на захоронение индейцев. Хотите поискать сокровища?</Russian>
+		<Hungarian>Felfedeztél egy Indián temetkezési helynek tűnő területet. Szeretnél kincset keresni?</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_CHRISTIAN_MISSIONARY</Tag>
@@ -43,6 +45,7 @@
 		<French>Vous avez découvert un [COLOR_UNIT_TEXT]missionnaire[COLOR_REVERT] perdu !</French>
 		<German>Ihr habt einen verlaufenen [COLOR_UNIT_TEXT]Missionar[COLOR_REVERT] entdeckt!</German>
 		<Russian>Вы обнаружили пропавшего [COLOR_UNIT_TEXT]миссионера[COLOR_REVERT], который согласен присоединиться к нам!</Russian>
+		<Hungarian>Megtaláltál egy elveszett [COLOR_UNIT_TEXT]misszionáriust[COLOR_REVERT]!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_FAILED_MISSIONARY</Tag>
@@ -51,6 +54,7 @@
 		<French>Vous avez découvert un [COLOR_UNIT_TEXT]missionnaire désabusé[COLOR_REVERT] de retour dans sa mission en déshérence. </French>
 		<German>Ihr habt einen [COLOR_UNIT_TEXT]gescheiterten Missionar[COLOR_REVERT] auf der Rückkehr von seiner gescheiterten Mission entdeckt!</German>
 		<Russian>Вы обнаружили [COLOR_UNIT_TEXT]разочаровавшегося миссионера[COLOR_REVERT], который бесцельно брел по тропе. Надо взять его с собой, иначе один он тут пропадет!</Russian>
+		<Hungarian>Megtaláltál egy [COLOR_UNIT_TEXT]hitehagyott misszionáriust[COLOR_REVERT], aki cél nélkül bolyongott, miután sikertelenül próbálkozott egy misszió létrehozásával.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_FAILED_TRADER</Tag>
@@ -59,6 +63,7 @@
 		<French>Vous avez découvert un [COLOR_UNIT_TEXT]marchand ruiné[COLOR_REVERT] de retour après l'échec de l'établissement de son comptoir.</French>
 		<German>Ihr habt einen [COLOR_UNIT_TEXT]gescheiterter Händler[COLOR_REVERT] auf der Rückkehr von seinem gescheiterten Handelsposten!</German>
 		<Russian>Вы встретили [COLOR_UNIT_TEXT]неудачливого торговца[COLOR_REVERT], разорившегося после провальной попытки основать торговый пост и решили помочь бедолаге.</Russian>
+		<Hungarian>Megtaláltál egy [COLOR_UNIT_TEXT]bukott kereskedőt[COLOR_REVERT], miután visszatért egy kereskedelmi állomás létrehozásának sikertelen kísérletéből.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_COLONIST</Tag>
@@ -67,14 +72,16 @@
 		<French>Vous avez découvert un [COLOR_UNIT_TEXT]colon[COLOR_REVERT] perdu d'une ancienne colonie !</French>
 		<German>Ihr habt einen verlorenen [COLOR_UNIT_TEXT]Kolonisten[COLOR_REVERT] einer gescheiterten Kolonie entdeckt!</German>
 		<Russian>Вы обнаружили пропавшего [COLOR_UNIT_TEXT]колониста[COLOR_REVERT] из колонии, которую сожгли индейцы!</Russian>
+		<Hungarian>Megtaláltál egy elveszett [COLOR_UNIT_TEXT]gyarmatosítót[COLOR_REVERT] egy korábbi, elhagyott kolóniáról!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_BUCCANNEER</Tag>
-		<English>You've discovered a [COLOR_UNIT_TEXT]buccanneer[COLOR_REVERT]! [NEWLINE]At first he seems ready to attack but after a moment of indecision he lowers his weapons and asks to join you.</English>
+		<English>You've discovered a [COLOR_UNIT_TEXT]buccaneer[COLOR_REVERT]! [NEWLINE]At first he seems ready to attack but after a moment of indecision he lowers his weapons and asks to join you.</English>
 		<Portuguese>Você descobriu um [COLOR_UNIT_TEXT]bucaneiro[COLOR_REVERT]! [NEWLINE]No começo ele parece pronto para atacar, mas depois de um momento de indecisão ele abaixa as armas e pede para se juntar a você.</Portuguese>
 		<French>Vous avez découvert un [COLOR_UNIT_TEXT]boucanier[COLOR_REVERT] ![NEWLINE] Il semblait d'abord prêt à vous attaquer mais il s'est ravisé en baissant ses armes et a démandé à vous rejoindre.</French>
 		<German>Ihr habt einen [COLOR_UNIT_TEXT]Bukanier[COLOR_REVERT] entdeckt! [NEWLINE]Zuerst scheint es, als würde er angreifen wollen, aber nach kurzer Zeit senkt er seine Waffen und bittet darum, sich uns anschließen zu dürfen.</German>
 		<Russian>Вы обнаружили [COLOR_UNIT_TEXT]буканьера[COLOR_REVERT]! [NEWLINE]Сначала кажется, что он хочет атаковать вас, но после секундной нерешительности опускает оружие и просит разрешения присоединиться к вам.</Russian>
+		<Hungarian>Megtaláltál egy [COLOR_UNIT_TEXT]martalócot[COLOR_REVERT]! [NEWLINE]Először úgy tűnik, hogy támadni fog, de egy pillanatnyi bizonytalanság után leereszti a fegyvereit és megkér, hogy csatlakozhasson hozzád.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_SLAVE_HUNTER</Tag>
@@ -83,6 +90,7 @@
 		<French>Vous avez découvert un [COLOR_UNIT_TEXT]chasseur d'esclaves[COLOR_REVERT] à la recherche de sa cible.</French>
 		<German>Ihr habt einen [COLOR_UNIT_TEXT]Sklavenjäger[COLOR_REVERT] auf der Suche nach Entflohenen entdeckt!</German>
 		<Russian>Вы обнаружили [COLOR_UNIT_TEXT]охотника за рабами[COLOR_REVERT], который пропал без вести во время погони за одним из своих беглых рабов!</Russian>
+		<Hungarian>Megtaláltál egy [COLOR_UNIT_TEXT]rabszolgavadászt[COLOR_REVERT], aki a szökött rabszolgák után kutat!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_SLAVE_MASTER</Tag>
@@ -91,6 +99,7 @@
 		<French>Vous avez découvert un [COLOR_UNIT_TEXT]maitre d'esclaves[COLOR_REVERT] perdu après avoir pourchassé des esclaves fugitifs.</French>
 		<German>Ihr habt einen [COLOR_UNIT_TEXT]Sklavenhalter[COLOR_REVERT] gefunden, der einen seiner entlaufenen Sklaven sucht!</German>
 		<Russian>Вы обнаружили [COLOR_UNIT_TEXT]надсмотрщика за рабами[COLOR_REVERT], который ищет работу. Нам пригодятся его умения!</Russian>
+		<Hungarian>Megtaláltál egy [COLOR_UNIT_TEXT]rabszolgafelügyelőt[COLOR_REVERT], aki az egyik szökött rabszolgájára vadászott, mikor eltűnt!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_MESTIZZO</Tag>
@@ -98,6 +107,7 @@
 		<Portuguese>Você descobriu um [COLOR_UNIT_TEXT]jovem nativo[COLOR_REVERT] na floresta.[NEWLINE]Olhando mais de perto, você adivinha que um de seus pais pode ter sido branco. Você pede a ele para ir com você.</Portuguese>
 		<German>Ihr habt einen [COLOR_UNIT_TEXT]jungen Ureinwohner[COLOR_REVERT] in den Wäldern entdeckt! [NEWLINE]Bei näherer Betrachtung fällt euch auf, dass einer seiner Elternteile Europäisch gewesen zu sein scheint.</German>
 		<Russian>В лесу вы обнаруживаете [COLOR_UNIT_TEXT]молодого индейца[COLOR_REVERT].[NEWLINE]Присмотревшись, вы догадываетесь, что один из его родителей мог быть белым. Вы предлагаете ему пойти с вами.</Russian>
+		<Hungarian>Egy [COLOR_UNIT_TEXT]Indián fiatalembert[COLOR_REVERT] találtál az erdőben.[NEWLINE]Közelebbről megnézve úgy látod, hogy az egyik szülője fehér lehetett. Megkéred, hogy jöjjön veled.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_MULATTO</Tag>
@@ -105,6 +115,7 @@
 		<Portuguese>Você descobriu um [COLOR_UNIT_TEXT]jovem negro[COLOR_REVERT]! [NEWLINE]Seu primeiro pensamento é que ele é um escravo fugitivo. Então ele conta que seu pai era o dono branco de sua mãe negra, que a levou para o deserto quando ela engravidou.</Portuguese>
 		<German>Ihr habt einen [COLOR_UNIT_TEXT]jungen Schwarzen[COLOR_REVERT] in den Wäldern entdeckt! [NEWLINE]Ihr haltet ihn zuerst für einen entlaufenen Sklaven. Doch er erzählt euch, dass seine Mutter von ihrem weißen Besitzer, seinem Vater, in die Wildnis geschickt wurde, nachdem sie schwanger geworden war.</German>
 		<Russian>Вы обнаружили [COLOR_UNIT_TEXT]молодого чернокожего парня[COLOR_REVERT]! [NEWLINE]Первая мысль, которая пришла к вам голову, что это беглый раб. Но он рассказывает вам, что его отец был белым владельцем его черной матери, которую тот выгнал из поместья, когда она забеременела. И вместе с несколькими вещами он дал им вольную.</Russian>
+		<Hungarian>Megtaláltál egy [COLOR_UNIT_TEXT]fiatal fekete férfit[COLOR_REVERT]! [NEWLINE]Az első gondolatod az, hogy egy szökött rabszolga. Aztán elmondja neked, hogy az apja a fekete anyjának fehér tulajdonosa volt, aki elüldözte a vadonba, amikor teherbe esett.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_CONQUISTADOR</Tag>
@@ -113,6 +124,7 @@
 		<French>Vous avez découvert un [COLOR_UNIT_TEXT]conquistador[COLOR_REVERT] perdu abandonné par les siens !</French>
 		<German>Ihr habt einen [COLOR_UNIT_TEXT]Konquistador[COLOR_REVERT] entdeckt, der von seiner Truppe getrennt wurde!</German>
 		<Russian>Вы обнаружили пропавшего [COLOR_UNIT_TEXT]конкистадора[COLOR_REVERT], который был разлучен со своими собратьями!</Russian>
+		<Hungarian>Megtaláltál egy elveszett [COLOR_UNIT_TEXT]konkvisztádort[COLOR_REVERT], aki elszakadt társaitól!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_DESERTED_SHIP</Tag>
@@ -121,6 +133,7 @@
 		<French>Vous avez découvert un [COLOR_UNIT_TEXT]navire[COLOR_REVERT] flottant sur les mers ! Tous les marins sont morts. Il semble par déshydratation.</French>
 		<German>Ihr habt auf hoher See ein steuerlos dahintreibendes [COLOR_UNIT_TEXT]Schiff[COLOR_REVERT] entdeckt! Die gesamte Besatzung ist tot. Es sieht so aus, als ob alle verdurstet seien.</German>
 		<Russian>Вы обнаружили дрейфующий в море [COLOR_UNIT_TEXT]корабль[COLOR_REVERT]! Все матросы мертвы. Кажется, они умерли от жажды...</Russian>
+		<Hungarian>Megtaláltál egy tengeren sodródó [COLOR_UNIT_TEXT]hajót[COLOR_REVERT]! Az összes matróza halott. Úgy tűnik, hogy szomjan haltak.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_EXPERIENCE</Tag>
@@ -131,6 +144,7 @@
 		<Italian>Esperienza</Italian>
 		<Spanish>Experiencia</Spanish>
 		<Russian>Опыт</Russian>
+		<Hungarian>Tapasztalat</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ANNOUNCE_EXPERIENCE</Tag>
@@ -141,6 +155,7 @@
 		<Italian>La scoperta ha fatto crescere l'esperienza dell'unità!</Italian>
 		<Spanish>¡El descubrimiento le ha dado experiencia a la unidad!</Spanish>
 		<Russian>Исследование дало вашему отряду немного опыта!</Russian>
+		<Hungarian>A felfedezés tapasztalatot adott az egységednek!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_EXPERIENCE_SEA</Tag>
@@ -151,6 +166,7 @@
 		<Italian>Esperienza</Italian>
 		<Spanish>Experiencia:</Spanish>
 		<Russian>Опыт</Russian>
+		<Hungarian>Tapasztalat</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ANNOUNCE_EXPERIENCE_SEA</Tag>
@@ -159,6 +175,7 @@
 		<French>L'équipage de votre navire a gagné de l'expérience !</French>
 		<German>Die Crew eures Schiffes hat etwas Erfahrung gewonnen!</German>
 		<Russian>Экипаж вашего корабля получил немного опыта!</Russian>
+		<Hungarian>A hajó legénysége szerzett némi tapasztalatot!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_HEALING</Tag>
@@ -185,6 +202,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Древняя медицина</Russian>
+		<Hungarian>Ősi Gyógyszer</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ANNOUNCE_HEALING</Tag>
@@ -195,6 +213,7 @@
 		<Italian>Una tribù di nativi ha curato l'unità!</Italian>
 		<Spanish>¡Una tribu nativa ha curado a vuestra unidad!</Spanish>
 		<Russian>Шаман племени индейцев вылечил ваш отряд!</Russian>
+		<Hungarian>Egy Indián törzs meggyógyította az egységedet!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_HIGH_GOLD</Tag>
@@ -230,6 +249,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>ЗОЛОТО!!!</Russian>
+		<Hungarian>Arany!!!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ANNOUNCE_GOLD</Tag>
@@ -240,6 +260,7 @@
 		<Italian>Hai scoperto preziosi manufatti!</Italian>
 		<Spanish>¡Habéis descubierto artefactos valiosos!</Spanish>
 		<Russian>Найдены ценные артефакты!</Russian>
+		<Hungarian>Értékes leleteket találtál!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_LOW_GOLD_SEA</Tag>
@@ -248,11 +269,12 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ANNOUNCE_GOLD_SEA</Tag>
-		<English>You've discovered some gold in a shipwreck!</English>
+		<English>You've discovered gold in a shipwreck!</English>
 		<Portuguese>Você descobriu algum ouro em um naufrágio!</Portuguese>
 		<French>Vous avez découvert de l'or dans les débris de l'épave !</French>
 		<German>Ihr habt etwas Gold in den Überresten eines verunglückten Schiffes entdeckt!</German>
 		<Russian>Вы нашли золото среди обломков корабля!</Russian>
+		<Hungarian>Aranyat találtál a hajóroncsban!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_HOSTILE_STRONG</Tag>
@@ -283,6 +305,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Враждебные индейцы</Russian>
+		<Hungarian>Ellenséges Indiánok</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ANNOUNCE_HOSTILE</Tag>
@@ -293,6 +316,7 @@
 		<Italian>Hai offeso i nativi, che attaccano la tua unità!</Italian>
 		<Spanish>¡Habéis ofendido a los Nativos, que atacan a vuestra unidad como venganza!</Spanish>
 		<Russian>Вы оскорбили туземцев, которые в отместку за это нападают на ваш отряд!</Russian>
+		<Hungarian>Megsértetted az Indiánokat, akik bosszúból megtámadták az egységedet!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_MAP</Tag>
@@ -323,6 +347,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Карта</Russian>
+		<Hungarian>Térkép</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ANNOUNCE_MAP</Tag>
@@ -333,6 +358,7 @@
 		<Italian>Hai scoperto un'antica mappa!</Italian>
 		<Spanish>¡Habéis descubierto un mapa antiguo!</Spanish>
 		<Russian>Местные охотники вырезали на старом пне план окрестностей. Какая полезная находка!</Russian>
+		<Hungarian>A helyi vadászok a régi falazatba vésték a környék vázlatát. Milyen hasznos felfedezés!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_MAP_SEA</Tag>
@@ -363,6 +389,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Карта</Russian>
+		<Hungarian>Térkép</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ANNOUNCE_MAP_SEA</Tag>
@@ -371,6 +398,7 @@
 		<French>Vous avez découvert une carte dans les débris de l'épave !</French>
 		<German>Ihr habt eine Karte in den Überresten eines verunglückten Schiffes entdeckt!</German>
 		<Russian>Вы нашли карту среди обломков затонувшего корабля!</Russian>
+		<Hungarian>Egy térképet találtál a hajóroncsban!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_NATIVE_MERC</Tag>
@@ -379,6 +407,7 @@
 		<French>Vous avez découvert un fier [COLOR_UNIT_TEXT]guerrier indigène[COLOR_REVERT] qui propose de vous rejoindre !</French>
 		<German>Ihr habt einen stolzen [COLOR_UNIT_TEXT]Ureinwohner-Krieger[COLOR_REVERT] entdeckt, der sich euch anschliesst!</German>
 		<Russian>Вы встретили гордого [COLOR_UNIT_TEXT]индейского воина[COLOR_REVERT], который желает присоединиться к вам!</Russian>
+		<Hungarian>Megtaláltál egy büszke [COLOR_UNIT_TEXT]Indián harcost[COLOR_REVERT], aki felajánlotta, hogy csatlakozik hozzád!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_NATIVE_SLAVE</Tag>
@@ -387,6 +416,7 @@
 		<French>Vous avez découvert un [COLOR_UNIT_TEXT]esclave indigène[COLOR_REVERT] fuyant la tribu qui le tenait.</French>
 		<German>Ihr habt einen [COLOR_UNIT_TEXT]Versklavten Ureinwohner[COLOR_REVERT] entdeckt, der von seinem Stamm geflohen ist.</German>
 		<Russian>Вы обнаружили [COLOR_UNIT_TEXT]беглого раба[COLOR_REVERT] из индейского племени.</Russian>
+		<Hungarian>Megtaláltál egy [COLOR_UNIT_TEXT]szökött rabszolgát[COLOR_REVERT], aki egy Indián törzstől menekült el.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CHIEF_NATIVE_SLAVE</Tag>
@@ -395,6 +425,7 @@
 		<French>Vous vous êtes montrés des guerriers hardis. Comme signe de notre amitué, venez prendre cet esclave en trop que nous avons capturé sur nos ennemis.</French>
 		<German>Ihr habt euch als starke Kämpfer erwiesen. Erlaubt uns euch diesen unwürdigen Gefangenen von einem unserer Beutetzüge als Geschenk zu übergeben.</German>
 		<Russian>Вы показали себя свирепыми воинами. В знак нашей дружбы возьми этого никчемного пленника, захваченного нашими славными воинами у врагов.</Russian>
+		<Hungarian>Megmutattad, hogy kemény harcos vagy. Barátságunk jeléül fogadd el ezt a hitvány foglyot, akit ellenségeinktől szereztünk!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_CHIEF_NATIVE_MERC</Tag>
@@ -403,6 +434,7 @@
 		<French>Un de nos jeunes guerriers cherche la gloire dans la bataille. Il demande à se battre à vos côtés contre vos ennemis.</French>
 		<German>Einer unsere jungen Krieger sucht den Ruhm des Kampfes. Er fragt, ob er mit euch Schulter an Schulter gegen eure Feinde kämpfen kann.</German>
 		<Russian>Один из наших молодых воинов ищет славы в бою. Он просит разрешения сражаться рядом с вами плечом к плечу против ваших врагов.</Russian>
+		<Hungarian>Egyik fiatal harcosunk a csatában akarja megtalálni a dicsőséget. Azt kéri, hogy harcolhasson melletted vállvetve az ellenségeid ellen.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_RUMORS_EL_DORADO</Tag>
@@ -413,6 +445,7 @@
 		<Italian>Voci su El Dorado</Italian>
 		<Spanish>Rumores sobre El Dorado</Spanish>
 		<Russian>Слухи об Эльдорадо</Russian>
+		<Hungarian>Pletykák El Doradóról</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ANNOUNCE_RUMORS_EL_DORADO</Tag>
@@ -421,6 +454,7 @@
 		<French>Des rumeurs se répandent en Europe selon lesquelles vous auriez trouvé le mythique [COLOR_SELECTED_TEXT]El Dorado[COLOR_REVERT] !</French>
 		<German>Gerüchte breiten sich in Europa aus, dass ihr die mystische Stadt [COLOR_SELECTED_TEXT]El Dorado[COLOR_REVERT] gefunden habt!</German>
 		<Russian>По всей Европе распространяются слухи, что вы нашли мифический город [COLOR_SELECTED_TEXT]Эльдорадо[COLOR_REVERT]!</Russian>
+		<Hungarian>Európa-szerte elterjedt a pletyka, hogy megtaláltad a legendás [COLOR_SELECTED_TEXT]El Dorado[COLOR_REVERT] városát!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_RUMORS_FOUNTAIN_OF_YOUTH</Tag>
@@ -431,6 +465,7 @@
 		<Italian>Voci sulla fontana della giovinezza</Italian>
 		<Spanish>Rumores sobre la Fuente de la Juventud</Spanish>
 		<Russian>Слухи о Фонтане молодости</Russian>
+		<Hungarian>Pletykák a Fiatalság Forrásáról</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ANNOUNCE_RUMORS_FOUNTAIN_OF_YOUTH</Tag>
@@ -439,6 +474,7 @@
 		<French>Des rumeurs se répandent en Europe selon lesquelles vous auriez trouvé la mythique [COLOR_SELECTED_TEXT]Fontaine de Jouvence[COLOR_REVERT] !</French>
 		<German>Gerüchte breiten sich in Europa aus, dass ihr den mystischen [COLOR_SELECTED_TEXT]Jungbrunnen[COLOR_REVERT] gefunden habt!</German>
 		<Russian>По Европе ходят слухи, что вы нашли карту, на которой указано расположение мифического [COLOR_SELECTED_TEXT]Фонтана молодости[COLOR_REVERT]!</Russian>
+		<Hungarian>Európában azt beszélik, hogy találtál egy térképet, amelyen a legendás [COLOR_SELECTED_TEXT]Fiatalság Forrása[COLOR_REVERT] látható!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_RUMORS_PIRATE_TREASURE</Tag>
@@ -449,6 +485,7 @@
 		<Italian>Voci su un tesoro dei pirati</Italian>
 		<Spanish>Rumores sobre un tesoro pirata</Spanish>
 		<Russian>Слухи о пиратских сокровищах</Russian>
+		<Hungarian>Pletykák egy Kalóz Kincsről</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ANNOUNCE_RUMORS_PIRATE_TREASURE</Tag>
@@ -457,6 +494,7 @@
 		<French>Des rumeurs se répandent en Europe selon lesquelles vous auriez trouvé le mythique [COLOR_SELECTED_TEXT]trésor de Barbe Noire[COLOR_REVERT] !</French>
 		<German>Gerüchte breiten sich in Europa aus, dass ihr eine Karte zu einem riesigen [COLOR_SELECTED_TEXT]Piratenschatz[COLOR_REVERT] gefunden habt!</German>
 		<Russian>По Европе ходят слухи, что вы нашли карту с указанием места, где зарыт [COLOR_SELECTED_TEXT]пиратский клад[COLOR_REVERT]!</Russian>
+		<Hungarian>Európában az a pletyka terjed, hogy megtaláltad egy hatalmas [COLOR_SELECTED_TEXT]kalózkincs[COLOR_REVERT] térképét!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_SCOUT</Tag>
@@ -487,6 +525,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Закаленный разведчик:Закаленные разведчики</Russian>
+		<Hungarian>Tapasztalt Felderítő:Tapasztalt Felderítő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ANNOUNCE_SCOUT</Tag>
@@ -497,6 +536,7 @@
 		<Italian>La tua unità è ora uno [COLOR_UNIT_TEXT]scout esperto[COLOR_REVERT].</Italian>
 		<Spanish>Vuestra unidad ahora es un [COLOR_UNIT_TEXT]Batidor curtido[COLOR_REVERT].</Spanish>
 		<Russian>Наш Разведчик, долгое время скитаясь по глуши, приобрел много полезных навыков и стал [COLOR_UNIT_TEXT]Закалённым разведчиком[COLOR_REVERT].</Russian>
+		<Hungarian>Az egységed mostantól [COLOR_UNIT_TEXT]tapasztalt felderítő[COLOR_REVERT].</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_SHIPWRECKED</Tag>
@@ -505,6 +545,7 @@
 		<French>Vous avez découvert les [COLOR_UNIT_TEXT]survivants[COLOR_REVERT] d'un nauffrage !</French>
 		<German>Ihr habt einen [COLOR_UNIT_TEXT]Überlebenden[COLOR_REVERT] eines Schiffsunglücks entdeckt!</German>
 		<Russian>Мы обнаружили [COLOR_UNIT_TEXT]выжившего[COLOR_REVERT] после кораблекрушения!</Russian>
+		<Hungarian>Egy [COLOR_UNIT_TEXT]túlélő[COLOR_REVERT] hajótöröttre bukkantál!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_TREASURE</Tag>
@@ -531,6 +572,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Сокровище</Russian>
+		<Hungarian>Kincs</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ANNOUNCE_TREASURE</Tag>
@@ -541,6 +583,7 @@
 		<Italian>Hai scoperto un antico tesoro!</Italian>
 		<Spanish>¡Habéis descubierto un antiguo tesoro!</Spanish>
 		<Russian>Вы обнаружили древнее сокровище!</Russian>
+		<Hungarian>Ősi kincset találtál!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_WAR</Tag>
@@ -555,6 +598,7 @@
 		<Italian>Hai offeso i nativi, che ti dichiarano guerra!</Italian>
 		<Spanish>¡Habéis ofendido a los Nativos, que os declaran la guerra como represalia!</Spanish>
 		<Russian>Вы серьезно оскорбили туземцев, которые в отместку нападают на ваш отряд!</Russian>
+		<Hungarian>Súlyosan megsértetted az Indiánokat, akik bosszúból hadat üzennek neked!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_RANGER</Tag>
@@ -563,6 +607,7 @@
 		<French>Vous avez découvert un garde foresteier blessé qui nous offre en retour ses services</French>
 		<German>Ihr habt einen verwundeten [COLOR_UNIT_TEXT]Ranger[COLOR_REVERT] entdeckt, der uns für unsere Hilfe seine Dienste anbietet!</German>
 		<Russian>Вы обнаружили раненого [COLOR_UNIT_TEXT]рейнджера[COLOR_REVERT] и помогли ему. В благодарность за это он желает присоединиться к нам!</Russian>
+		<Hungarian>Megtaláltál egy sebesült [COLOR_UNIT_TEXT]járőrt[COLOR_REVERT], aki hálásan felajánlja neked a szolgálatait!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_NATIVE_TRADER</Tag>
@@ -571,13 +616,15 @@
 		<French>Vous avez découvert un [COLOR_UNIT_TEXT]marchand avec les indigènes[COLOR_REVERT] qui s'était perdu. Il demande à travailler avec nous.</French>
 		<German>Ihr habt einen [COLOR_UNIT_TEXT]Ureinwohnerhändler[COLOR_REVERT] entdeckt, der die Orientierung verloren hatte und Euch nun seine Dienste anbietet!</German>
 		<Russian>Вы обнаружили [COLOR_UNIT_TEXT]торговца с индейцами[COLOR_REVERT], который заблудился в этих диких местах. Он хочет остаться и работать вместе с нами!</Russian>
+		<Hungarian>Megtaláltál egy [COLOR_UNIT_TEXT]Indián kereskedőt[COLOR_REVERT], aki eltévedt. Ő most már neked akar dolgozni!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_CRAZY_SECT_OF_MISSIONARIES</Tag>
-		<English>Milord, we've found [COLOR_WARNING_TEXT]Christian missionaries[COLOR_REVERT] in the wilderness who seem to have gone crazy. They pray to small yellow-blue frogs in a pool of water.</English>
+		<English>Milord, we've found [COLOR_WARNING_TEXT]Christian missionaries[COLOR_REVERT] in the wilderness who seem to have gone crazy. They pray to small bright-yellow frogs with black eyes.</English>
 		<Portuguese>Milorde, encontramos [COLOR_WARNING_TEXT]missionários cristãos[COLOR_REVERT] no deserto que parecem ter enlouquecido. Eles rezam para pequenos sapos amarelo-azulados em uma piscina de água.</Portuguese>
 		<German>Milord, wir haben [COLOR_WARNING_TEXT]christliche Missionare[COLOR_REVERT] in der Wildnis gefunden, die anscheinend verrückt sind. Sie beten kleine bunte Frösche in einem Tümpel an.</German>
 		<Russian>Милорд, в пустыне мы обнаружили [COLOR_WARNING_TEXT]христианских миссионеров[COLOR_REVERT], которые, кажется, сошли с ума. Они молятся маленьким желто-голубым лягушкам в бассейне с водой.</Russian>
+		<Hungarian>Uram, [COLOR_WARNING_TEXT]keresztény misszionáriusokat[COLOR_REVERT] találtunk a vadonban, akik úgy tűnik, megőrültek. Kis sárga-kék békákhoz imádkoznak egy tócsában.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_HOSTILE_RANGER_IN_THE_WILDERNESS</Tag>
@@ -585,6 +632,7 @@
 		<Portuguese>Milorde, encontramos um [COLOR_WARNING_TEXT]ranger[COLOR_REVERT] no deserto que se recusa a falar conosco. Sempre que nos aproximamos ele ataca.</Portuguese>
 		<German>Milord, wir haben einen [COLOR_WARNING_TEXT]Ranger[COLOR_REVERT] in der Wildnis gefunden, der sich weigerte mit uns zu reden. Als wir uns näherten, griff er uns überraschend an.</German>
 		<Russian>Милорд, в глуши  мы нашли [COLOR_WARNING_TEXT]рейнджера[COLOR_REVERT], который отказывается с нами разговаривать. Всякий раз, когда мы приближаемся, он атакует.</Russian>
+		<Hungarian>Uram, találtunk egy [COLOR_WARNING_TEXT]járőrt[COLOR_REVERT] a vadonban, aki nem hajlandó beszélni velünk. Amikor csak közeledni próbálunk felé, megtámad minket.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_SEVEN_CITIES_OF_CIBOLA</Tag>
@@ -592,13 +640,15 @@
 		<Portuguese>Encontramos [COLOR_SELECTED_TEXT]Cibola[COLOR_REVERT], a lendária cidade do ouro. Infelizmente outros [COLOR_WARNING_TEXT]conquistadores[COLOR_REVERT] chegaram aqui antes de nós. Eles não querem compartilhar sua riqueza.</Portuguese>
 		<German>Wir haben die legendäre goldene Stadt [COLOR_SELECTED_TEXT]Cibola[COLOR_REVERT] gefunden. Leider haben andere [COLOR_WARNING_TEXT]Konquistadoren[COLOR_REVERT] sie vor uns entdeckt. Sie sind nicht bereit, deren Reichtümer zu teilen.</German>
 		<Russian>Мы нашли [COLOR_SELECTED_TEXT]Сиболу[COLOR_REVERT], легендарный золотой город. К сожалению, другие [COLOR_WARNING_TEXT]конкистадоры[COLOR_REVERT] добрались до него раньше нас. Они не хотят делиться своим богатством.</Russian>
+		<Hungarian>Megtaláltuk [COLOR_SELECTED_TEXT]Cibolát[COLOR_REVERT], a legendás aranyvárost. Sajnos más [COLOR_FIGYELEM_TEXT]konkvisztádorok[COLOR_REVERT] előttünk értek ide. Nem akarnak osztozni velünk a gazdagságán.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_CONQUISTADOR_TREASURE_GUARD</Tag>
-		<English>Milord, we found a mysterious [COLOR_WARNING_TEXT]mounted conquistador[COLOR_REVERT] carrying a small treasure. When we asked where he was from he immediately attacked.</English>
+		<English>Milord, we found a mysterious [COLOR_WARNING_TEXT]mounted conquistador[COLOR_REVERT] carrying a small treasure. When we asked where he was from, he attacked immediately.</English>
 		<Portuguese>Milorde, encontramos um misterioso [COLOR_WARNING_TEXT]conquistador montado[COLOR_REVERT] carregando um pequeno tesouro. Quando perguntamos de onde ele era, ele imediatamente atacou.</Portuguese>
 		<German>Milord, wir haben einen mysteriösen [COLOR_WARNING_TEXT]Berittenen Konquistador[COLOR_REVERT] getroffen, der einen kleinen Schatz mit sich führte. Als wir fragten, von woher er kommt, griff er uns unverzüglich an.</German>
 		<Russian>Милорд, мы нашли таинственного [COLOR_WARNING_TEXT]конного конкистадора[COLOR_REVERT] с небольшим сокровищем. Когда мы спросили, откуда он, он сразу напал на нас.</Russian>
+		<Hungarian>Uram, találtunk egy titokzatos [COLOR_WARNING_TEXT]lovas konkvisztádort[COLOR_REVERT], akinél egy kis kincs van. Amikor megkérdeztük, hogy honnan jött, azonnal megtámadt minket.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_NATIVES_ON_WAR_PATH</Tag>
@@ -606,6 +656,7 @@
 		<Portuguese>Os [COLOR_WARNING_TEXT]nativos[COLOR_REVERT] desta aldeia já estavam se preparando para entrar em pé de guerra. Esta vai ser uma luta difícil.</Portuguese>
 		<German>So wie es scheint, bereiten sich die [COLOR_WARNING_TEXT]Ureinwohner[COLOR_REVERT] dieser Siedlung darauf vor, auf den Kriegspfad zu gehen. Dies wird ein schwieriger Kampf werden.</German>
 		<Russian>[COLOR_WARNING_TEXT]Индейцы[COLOR_REVERT] в этой деревне уже готовы выйти на тропу войны. Это будет тяжелая битва.</Russian>
+		<Hungarian>Az [COLOR_WARNING_TEXT]Indiánok[COLOR_REVERT] ebben a faluban már készülődtek a harci ösvényre lépni. Ez kemény küzdelem lesz!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_TREASURE_RUN</Tag>
@@ -613,6 +664,7 @@
 		<Portuguese>Milorde, encontramos um [COLOR_WARNING_TEXT]trem do tesouro[COLOR_REVERT] indefeso pertencente aos nossos inimigos. Não deixe escapar!</Portuguese>
 		<German>Milord, wir scheinen einen unverteidigten [COLOR_WARNING_TEXT]Schatzzug[COLOR_REVERT] unserer Feinde entdeckt zu haben. Wir sollten sie schnell fassen, bevor sie fliehen!</German>
 		<Russian>Милорд, мы нашли незащищенный [COLOR_WARNING_TEXT]поезд с сокровищами[COLOR_REVERT], принадлежащий нашим врагам. Не дайте ему уйти!</Russian>
+		<Hungarian>Uram, találtunk egy védtelen [COLOR_WARNING_TEXT]kincset[COLOR_REVERT], ami az ellenségeinké. Ne hagyjuk megszökni!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_CRIMINAL_CAMP</Tag>
@@ -620,6 +672,7 @@
 		<Portuguese>Isto nada mais é do que um acampamento de [COLOR_WARNING_TEXT]criminosos e bandidos[COLOR_REVERT]. Mostraremos a eles a lei e a ordem!</Portuguese>
 		<German>Dies scheint ein Lager voller [COLOR_WARNING_TEXT]Krimineller und Gesetzloser[COLOR_REVERT] zu sein. Lasst uns ihnen Recht und Gottesfurcht beibringen!</German>
 		<Russian>Это не что иное, как лагерь [COLOR_WARNING_TEXT]каторжников и преступников[COLOR_REVERT]. Мы покажем им закон и порядок!</Russian>
+		<Hungarian>Ez nem más, mint [COLOR_WARNING_TEXT]bűnözők és törvényen kívüliek[COLOR_REVERT] tábora. Majd mi megmutatjuk nekik a törvényt és a rendet!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_DESERTED_MILITIA</Tag>
@@ -627,6 +680,7 @@
 		<Portuguese>Milorde, encontramos um [COLOR_WARNING_TEXT]covarde[COLOR_REVERT] que desertou da milícia colonial. Devemos levá-lo à justiça.</Portuguese>
 		<German>Milord, es scheint, wir haben einen [COLOR_WARNING_TEXT]Fahnenflüchtigen[COLOR_REVERT] gefunden, der feige vor seinen Pflichten in der Kolonialmiliz geflohen ist. Wir sollten ihn seiner gerechten Strafe zuführen, damit er wieder an seine Pflichten erinnert wird.</German>
 		<Russian>Милорд, мы наткнулись на [COLOR_WARNING_TEXT]труса[COLOR_REVERT], дезертировавшего из колониального ополчения. Мы должны привлечь его к ответственности.</Russian>
+		<Hungarian>Uram, találtunk egy [COLOR_WARNING_TEXT]gyávát[COLOR_REVERT], aki dezertált a gyarmati nemzetőrségből. Bíróság elé kell állítanunk!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_RUNAWAY_NATIVE_SLAVES</Tag>
@@ -634,6 +688,7 @@
 		<Portuguese>Milorde, encontramos [COLOR_WARNING_TEXT]escravos nativos[COLOR_REVERT] fugitivos. Vamos capturá-los para que possamos devolvê-los aos seus donos.</Portuguese>
 		<German>Milord, wir haben entlaufene [COLOR_WARNING_TEXT]Versklavte Ureinwohner[COLOR_REVERT] gefunden. Wir sollten sie wieder einfangen und zu ihren rechtmäßigen Besitzern zurückbringen.</German>
 		<Russian>Милорд, мы нашли беглых [COLOR_WARNING_TEXT]туземных рабов[COLOR_REVERT]. Давайте поймаем их, чтобы мы могли вернуть их владельцам. Или оставим себе.</Russian>
+		<Hungarian>Uram, szökött [COLOR_WARNING_TEXT]Indián rabszolgákat[COLOR_REVERT] találtunk. Kapjuk el őket, hogy visszavihessük őket a gazdáikhoz!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_RUNAWAY_AFRICAN_SLAVES</Tag>
@@ -641,6 +696,7 @@
 		<Portuguese>Milorde, encontramos [COLOR_WARNING_TEXT]escravos africanos[COLOR_REVERT] fugitivos. Vamos pegá-los para que possamos devolvê-los aos seus donos.</Portuguese>
 		<German>Milord, wir haben entlaufene [COLOR_WARNING_TEXT]Versklavte Afrikaner[COLOR_REVERT] gefunden. Wir sollten sie wieder einfangen und zu ihren rechtmäßigen Besitzern zurückbringen.</German>
 		<Russian>Милорд, мы нашли беглых [COLOR_WARNING_TEXT]африканских рабов[COLOR_REVERT]. Давайте поймаем их - на плантациях не хватает работников.</Russian>
+		<Hungarian>Uram, szökött [COLOR_WARNING_TEXT]afrikai rabszolgákat[COLOR_REVERT] találtunk. Hadd fogjuk el őket, hogy visszaadhassuk őket a gazdáiknak!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_RUNAWAY_SERVANT</Tag>
@@ -648,6 +704,7 @@
 		<Portuguese>Milorde, encontramos um [COLOR_WARNING_TEXT]servo contratado[COLOR_REVERT] que fugiu de um mestre severo. Ele estava tão assustado que nos atacou para evitar ser levado para casa.</Portuguese>
 		<German>Milord, wir haben einen [COLOR_WARNING_TEXT]Schuldknecht[COLOR_REVERT] gefunden, der von den Züchtigungen seines Herrn geflohen ist. Er war so verängstigt, wieder dorthin zurückgebracht zu werden, daß er uns angriff.</German>
 		<Russian>Милорд, мы нашли [COLOR_WARNING_TEXT]кабального слугу[COLOR_REVERT], который сбежал от сурового хозяина. Он был так напуган, что чуть не напал на нас, не желая возвращаться домой.</Russian>
+		<Hungarian>Uram, találtunk egy [COLOR_WARNING_TEXT]szerződéses szolgát[COLOR_REVERT], aki elmenekült a kemény gazdája elől. Annyira megijedt, hogy ránk támadt, nehogy hazavigyük.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ARMED_NATIVE_SLAVES_COLONY</Tag>
@@ -655,6 +712,7 @@
 		<Portuguese>Milorde, encontramos uma vila escondida de [COLOR_WARNING_TEXT]escravos nativos[COLOR_REVERT] fugitivos, todos bem armados. Como eles fugiram? Onde eles conseguiram essas armas?</Portuguese>
 		<German>Milord, wir haben ein verstecktes Dorf von entlaufenen [COLOR_WARNING_TEXT]Versklavten Ureinwohnern[COLOR_REVERT] gefunden, die allesamt gut bewaffnet sind. Wie konnten sie fliehen und woher haben sie diese Waffen?</German>
 		<Russian>Милорд, мы нашли тайную деревню беглых [COLOR_WARNING_TEXT]индейских рабов[COLOR_REVERT], все хорошо вооружены. Как они могли сбежать? Где они взяли оружие?</Russian>
+		<Hungarian>Uram, találtunk egy rejtett falut, ahol szökött [COLOR_WARNING_TEXT]Indián rabszolgák[COLOR_REVERT] élnek, mind jól felfegyverkezve. Vajon hogyan szöktek el? Honnan szerezték azokat a fegyvereket?</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ARMED_AFRICAN_SLAVES_COLONY</Tag>
@@ -662,6 +720,7 @@
 		<Portuguese>Milorde, encontramos uma vila escondida de [COLOR_WARNING_TEXT]escravos africanos[COLOR_REVERT] fugitivos, todos bem armados. Como eles fugiram? Onde eles conseguiram essas armas?</Portuguese>
 		<German>Milord, wir haben ein verstecktes Dorf von entlaufenen [COLOR_WARNING_TEXT]Versklavten Afrikanern[COLOR_REVERT] gefunden, die allesamt gut bewaffnet sind. Wie konnten sie fliehen? Und woher haben sie all diese Waffen?</German>
 		<Russian>Милорд, мы нашли тайную деревню беглых [COLOR_WARNING_TEXT]африканских рабов[COLOR_REVERT], все хорошо вооружены. Как они могли сбежать? Где они взяли оружие?</Russian>
+		<Hungarian>Uram, találtunk egy rejtett falut, ahol szökött [COLOR_WARNING_TEXT]afrikai rabszolgák[COLOR_REVERT] élnek, mindannyian jól felfegyverkezve. Vajon hogyan szöktek el? Honnan szerezték azokat a fegyvereket?</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_SCALP_HUNTER</Tag>
@@ -669,6 +728,7 @@
 		<Portuguese>Milorde, encontramos [COLOR_WARNING_TEXT]mercenários nativos[COLOR_REVERT] fortemente armados. Aparentemente, alguém lhes prometeu uma recompensa pelos nossos escalpos.</Portuguese>
 		<German>Milord, wir sind auf schwer bewaffnete [COLOR_WARNING_TEXT]Indianische Söldner[COLOR_REVERT] getroffen. Anscheinend hat man ihnen ein Kopfgeld für unsere Scalps geboten.</German>
 		<Russian>Милорд, мы встретили хорошо вооруженных [COLOR_WARNING_TEXT]индейских наемников[COLOR_REVERT]. Видимо, кто-то обещал им награду за наши скальпы.</Russian>
+		<Hungarian>Uram, erősen felfegyverzett [COLOR_WARNING_TEXT]Indián zsoldosokkal[COLOR_REVERT] találkoztunk. Úgy tűnik, valaki vérdíjat ígért nekik a skalpjainkért.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_DAMAGED_WAGON_TRAIN</Tag>
@@ -676,6 +736,7 @@
 		<Portuguese>Milorde, encontramos um [COLOR_WARNING_TEXT]carroça[COLOR_REVERT] fortemente danificado no deserto. Podemos consertá-lo, mas não há vestígios de seus proprietários.</Portuguese>
 		<German>Milord, wir haben einen aufgegebenen [COLOR_WARNING_TEXT]Planwagen[COLOR_REVERT] in der Wildnis gefunden, den wir mit einigem Aufwand reparieren konnten. Von den Besitzern fand sich keinerlei Spur mehr.</German>
 		<Russian>Милорд, в глуши мы нашли сильно поврежденную [COLOR_WARNING_TEXT]повозку[COLOR_REVERT]. Следов владельцев не видно. Мы починим её и заберём себе.</Russian>
+		<Hungarian>Uram, találtunk egy súlyosan megrongálódott [COLOR_WARNING_TEXT]ekhós szekeret[COLOR_REVERT] a vadonban. Meg tudjuk javítani, de a tulajdonosainak nyoma sincs.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ESCAPING_SMUGGLING_SHIP</Tag>
@@ -683,12 +744,14 @@
 		<Portuguese>Milorde, encontramos o porto secreto de contrabando dos [COLOR_WARNING_TEXT]comerciantes do mercado negro[COLOR_REVERT] locais. Eles estão tentando fugir com seu navio.</Portuguese>
 		<German>Milord, anscheinend haben wir das Versteck der lokalen [COLOR_WARNING_TEXT]Schwarzmarkthändler[COLOR_REVERT] gefunden. Anscheinend vollkommen überrascht, setzen sie eiligst Segel, um doch noch mit ihrem wendigen Schiff zu entkommen.</German>
 		<Russian>Милорд, мы нашли секретный порт контрабанды местных [COLOR_WARNING_TEXT]торговцев черного рынка[COLOR_REVERT]. Они пытаются бежать на своем корабле.</Russian>
+		<Hungarian>Uram, megtaláltuk a helyi [COLOR_WARNING_TEXT]feketepiaci kereskedők[COLOR_REVERT] titkos csempészkikötőjét. Megpróbálnak elmenekülni a hajójukkal.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ATTACKING_PIRATE_SHIP</Tag>
 		<English>Milord, we've found a half-sunk ship. It looks like it was attacked by [COLOR_WARNING_TEXT]pirates[COLOR_REVERT].</English>
 		<Portuguese>Milorde, encontramos um navio meio afundado. Parece que foi atacado por [COLOR_WARNING_TEXT]piratas[COLOR_REVERT].</Portuguese>
 		<German>Milord, wir haben ein noch treibendes, aber unrettbar beschädigtes Schiff mit Spuren eines Kampfes entdeckt. Es wurde anscheinend von [COLOR_WARNING_TEXT]Piraten[COLOR_REVERT] angegriffen.</German>
+		<Hungarian>Uram, találtunk egy félig elsüllyedt hajót. Úgy tűnik, hogy [COLOR_WARNING_TEXT]kalózok[COLOR_REVERT] támadták meg.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ATTACKING_PIRATE_FRIGATE</Tag>
@@ -696,6 +759,7 @@
 		<Portuguese>Milorde, encontramos um navio meio afundado. Parece que foi atacado por [COLOR_WARNING_TEXT]piratas[COLOR_REVERT].</Portuguese>
 		<German>Milord, wir haben ein noch treibendes, aber unrettbar beschädigtes Schiff mit Spuren eines Kampfes entdeckt. Es wurde anscheinend von [COLOR_WARNING_TEXT]Piraten[COLOR_REVERT] angegriffen.</German>
 		<Russian>Милорд, мы нашли полузатонувший корабль. Похоже, на него напали [COLOR_WARNING_TEXT]пираты[COLOR_REVERT].</Russian>
+		<Hungarian>Uram, találtunk egy félig elsüllyedt hajót. Úgy tűnik, hogy [COLOR_WARNING_TEXT]kalózok[COLOR_REVERT] támadták meg.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_WOLF_PACK</Tag>
@@ -703,6 +767,7 @@
 		<Portuguese>Milorde, a caverna que encontramos é o covil de uma [COLOR_WARNING_TEXT]matilha de lobos[COLOR_REVERT]. Eles voltaram da caçada, nos cercando, prontos para atacar.</Portuguese>
 		<German>Milord, die Höhle, die wir betreten haben, scheint das Heim eines [COLOR_WARNING_TEXT]Wolfsrudels[COLOR_REVERT] zu sein. Sie sind nun von ihrer Jagd zurückgekehrt und kreisen uns immer mehr ein.</German>
 		<Russian>Милорд, найденная нами пещера оказалась логовом [COLOR_WARNING_TEXT]волчьей стаи[COLOR_REVERT]. Они кружат вокруг нас, готовые атаковать.</Russian>
+		<Hungarian>Uram, a barlangról, amelyet találtunk, kiderült, hogy egy [COLOR_WARNING_TEXT]farkasfalka[COLOR_REVERT] barlangja. Visszatértek a vadászatból és körülöttünk köröznek, támadásra készen.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_GRIZZLY_GRIM</Tag>
@@ -710,6 +775,7 @@
 		<Portuguese>Milorde, a caverna que encontramos parece ser o lar de um [COLOR_WARNING_TEXT]pardo[COLOR_REVERT]. Nós o acordamos de seu sono. Ele não gosta disso.</Portuguese>
 		<German>Milord, die Höhle, die wir betreten haben, scheint das Heim eines [COLOR_WARNING_TEXT]Grizzlys[COLOR_REVERT] zu sein. Er scheint es gar nicht zu mögen, dass wir ihn aus seinem Schlaf geweckt haben.</German>
 		<Russian>Милорд, найденная нами пещера, похоже, является домом для [COLOR_WARNING_TEXT]гризли[COLOR_REVERT]. И мы разбудили его... Ему это явно не нравится...</Russian>
+		<Hungarian>Uram, úgy tűnik, hogy a barlang, amelyet találtunk, egy [COLOR_WARNING_TEXT]szürkemedve[COLOR_REVERT] otthona. Felébresztettük álmából. Ezt nem szereti.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_SEE_YOU_LATER_ALLIGATOR</Tag>
@@ -717,6 +783,7 @@
 		<Portuguese>Milorde, encontramos um [COLOR_WARNING_TEXT]ninho de crocodilo[COLOR_REVERT]. Essas feras parecem estar com fome. É melhor não nos aproximarmos se não quisermos ser o almoço deles.</Portuguese>
 		<German>Milord, wir haben ein ganzes Gelege von [COLOR_WARNING_TEXT]Alligatoren[COLOR_REVERT] gefunden. Diese Biester scheinen hungrig zu sein. Wir sollten uns ihnen daher nicht weiter nähern.</German>
 		<Russian>Милорд, мы нашли [COLOR_WARNING_TEXT]гнездо аллигатора[COLOR_REVERT]. Эти звери кажутся голодными. Нам лучше не приближаться, если мы не хотим стать их обедом.</Russian>
+		<Hungarian>Uram, találtunk egy [COLOR_WARNING_TEXT]alligátorfészket[COLOR_REVERT]. Úgy tűnik, ezek a bestiák éhesek. Jobb, ha nem megyünk közelebb, ha nem akarunk az ebédjük lenni.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_MOTHER_BEAR</Tag>
@@ -724,6 +791,7 @@
 		<Portuguese>Milorde, encontramos uma [COLOR_WARNING_TEXT]mãe ursa preta[COLOR_REVERT] com seus filhotes. Ela está cobrando!</Portuguese>
 		<German>Milord, wir sind über eine [COLOR_WARNING_TEXT]Schwarzbärin[COLOR_REVERT] mit ihrem Jungen gestolpert. Die Mutter stürmt nun auf uns zu, um uns anzugreifen!</German>
 		<Russian>Милорд, мы наткнулись на [COLOR_WARNING_TEXT]самку черного медведя[COLOR_REVERT] с детенышами. Кажется, нам не рады!</Russian>
+		<Hungarian>Milord, egy [COLOR_WARNING_TEXT]szürkemedve anyába[COLOR_REVERT] botlottunk a kölykeivel. Támad!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_WHITE_HUNTER_IN_THE_SNOW</Tag>
@@ -731,6 +799,7 @@
 		<Portuguese>Milorde, encontramos o [COLOR_WARNING_TEXT]urso mais gigantesco[COLOR_REVERT] que já vimos. É branco como a neve e incrivelmente rápido e forte.</Portuguese>
 		<German>Milord, wir haben den [COLOR_WARNING_TEXT]größten Bären aller Zeiten[COLOR_REVERT] gefunden. Er ist weiß wie Schnee, unglaublich stark und sehr schnell.</German>
 		<Russian>Милорд, мы нашли [COLOR_WARNING_TEXT]самого гигантского медведя[COLOR_REVERT], которого когда-либо видели. Он белый как снег и невероятно быстрый и сильный.</Russian>
+		<Hungarian>Uram, megtaláltuk a [COLOR_WARNING_TEXT]legóriásibb medvét[COLOR_REVERT], amit valaha láttunk. Fehér, mint a hó, hihetetlenül gyors és erős.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_LYNX_TRAIL</Tag>
@@ -738,27 +807,31 @@
 		<Portuguese>Milorde, encontramos um cervo morto. Nosso batedores também viu pegadas de um [COLOR_WARNING_TEXT]lince[COLOR_REVERT] que está caçando nesta área.</Portuguese>
 		<German>Milord, wir haben ein totes Reh gefunden. Unsere Späher berichten, dass die Spuren auf einen [COLOR_WARNING_TEXT]Luchs[COLOR_REVERT] hindeuten, der in dieser Gegend jagt.</German>
 		<Russian>Милорд, мы нашли мертвого оленя. Наши разведчики также заметили следы [COLOR_WARNING_TEXT]рыси[COLOR_REVERT], которая охотится в этом районе.</Russian>
+		<Hungarian>Uram, találtunk egy döglött szarvast. A felderítőink egy [COLOR_WARNING_TEXT]hiúz[COLOR_REVERT] lábnyomait is látták, amely ezen a területen vadászik.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_SHADOW_IN_THE_JUNGLE</Tag>
-		<English>Milord, our men say they saw [COLOR_WARNING_TEXT]a shadow moving in the trees[COLOR_REVERT]. Maybe we should listen to them and get ready for an attack.</English>
+		<English>Milord, our men say they saw [COLOR_WARNING_TEXT]a shadow moving through the trees[COLOR_REVERT]. Maybe we should listen to them and get ready for an attack.</English>
 		<Portuguese>Milorde, nossos homens dizem que viram [COLOR_WARNING_TEXT]uma sombra se movendo nas árvores[COLOR_REVERT]. Talvez devêssemos ouvi-los e nos preparar para um ataque.</Portuguese>
 		<German>Milord, unsere Männer berichten über einen [COLOR_WARNING_TEXT]Schatten, der sich in den Bäumen bewegt[COLOR_REVERT]. Wir sollten vielleicht auf sie hören und uns auf einen Angriff vorbereiten.</German>
 		<Russian>Милорд, наши люди говорят, что видели [COLOR_WARNING_TEXT]тень, движущуюся среди деревьев[COLOR_REVERT]. Может быть, нам стоит прислушаться к ним и подготовиться к нападению?</Russian>
+		<Hungarian>Uram, az embereink azt mondják, hogy [COLOR_WARNING_TEXT]egy árnyékot láttak mozogni a fák között[COLOR_REVERT]. Talán hallgatnunk kellene rájuk és felkészülni a támadásra.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_COUGAR_IN_THE_NIGHT</Tag>
-		<English>Milord, the men at the campfire heard faint noises in the grass. We think a [COLOR_WARNING_TEXT]big cat[COLOR_REVERT] or some other predator is close by.</English>
+		<English>Milord, the men at the campfire hear faint noises in the grass. We think a [COLOR_WARNING_TEXT]big cat[COLOR_REVERT] or some other predator is close by.</English>
 		<Portuguese>Milorde, os homens junto à fogueira ouviram ruídos fracos na grama. Achamos que um [COLOR_WARNING_TEXT]gato grande[COLOR_REVERT] ou algum outro predador está por perto.</Portuguese>
 		<German>Milord, die Männer am Lagerfeuer berichten, daß sie leise Geräusche im Gras gehört haben. Wir vermuten eine [COLOR_WARNING_TEXT]Raubkatze[COLOR_REVERT] oder ein anderes Raubtier in der Nähe.</German>
 		<Russian>Милорд, люди у костра слышали слабые шорохи в траве. Мы думаем, что поблизости находится [COLOR_WARNING_TEXT]большая кошка[COLOR_REVERT] или другой хищник.</Russian>
+		<Hungarian>Uram, a férfiak a tábortűznél halk zajokat hallottak a fűben. Úgy gondoljuk, hogy egy [COLOR_WARNING_TEXT]nagymacska[COLOR_REVERT] vagy más ragadozó van a közelben.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_GREAT_WHITE</Tag>
-		<English>Milord, there are remnants of a sunken ship along with dead sailors floating in the water. Their blood has attracted a [COLOR_WARNING_TEXT]great white shark[COLOR_REVERT].</English>
+		<English>Milord, there's a sunken ship along with dead sailors still floating in the water. Their blood has attracted a [COLOR_WARNING_TEXT]great white shark[COLOR_REVERT].</English>
 		<Portuguese>Milorde, há restos de um navio afundado junto com marinheiros mortos flutuando na água. O sangue deles atraiu um [COLOR_WARNING_TEXT]grande tubarão branco[COLOR_REVERT].</Portuguese>
 		<German>Milord, zwischen den Wrackteilen eines gesunkenen Schiffes treiben auch die Körper toter Seeleute im Wasser. Ihr Blut scheint einen [COLOR_WARNING_TEXT]Weissen Hai[COLOR_REVERT] angelockt zu haben.</German>
 		<Russian>Милорд, в воде плавают остатки затонувшего корабля вместе с мертвыми моряками. Их кровь привлекла [COLOR_WARNING_TEXT]большую белую акулу[COLOR_REVERT].</Russian>
+		<Hungarian>Uram, egy elsüllyedt hajó maradványai és halott matrózok úsznak a vízben. A vérük idevonzott egy [COLOR_WARNING_TEXT]nagy fehér cápát[COLOR_REVERT].</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_MOBY_DICK</Tag>
@@ -766,6 +839,7 @@
 		<Portuguese>Milorde, algo [COLOR_WARNING_TEXT]gigantesco[COLOR_REVERT] deve ter batido e quase afundado aquele navio. Mas o que poderia ter sido tão grande?</Portuguese>
 		<German>Milord, irgendetwas [COLOR_WARNING_TEXT]Riesiges[COLOR_REVERT] scheint dieses Schiff gerammt und beinahe zum Kentern gebracht zu haben. Aber was kann so groß gewesen sein?</German>
 		<Russian>Милорд, должно быть, что-то [COLOR_WARNING_TEXT]гигантское[COLOR_REVERT] протаранило и чуть не потопило этот корабль. Но что могло быть таким огромным?</Russian>
+		<Hungarian>Uram, valami [COLOR_WARNING_TEXT]gigantikus[COLOR_REVERT] dolog rontott neki és majdnem elsüllyesztette azt a hajót. De mi lehetett ilyen hatalmas?</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_KRAKEN_ARMS</Tag>
@@ -773,6 +847,7 @@
 		<Portuguese>Milorde, parece que esta nave foi destruída por forças incríveis. Um dos nossos antigos marinheiros jura que este só poderia ter sido um [COLOR_WARNING_TEXT]kraken gigante[COLOR_REVERT].</Portuguese>
 		<German>Milord, es scheint, dass dieses Schiff von unglaublichen Kräften auseinander gerissen wurde. Die alten Seebären in unserer Besatzung sind sich einig, daß dies nur ein außerordentlich [COLOR_WARNING_TEXT]großer Krake[COLOR_REVERT] gewesen sein kann.</German>
 		<Russian>Милорд, кажется, этот корабль разорвало на части что-то, обладающее невероятной силой. Один из наших старых моряков клянется, что это мог быть только [COLOR_WARNING_TEXT]гигантский кракен[COLOR_REVERT].</Russian>
+		<Hungarian>Uram, úgy tűnik, ezt a hajót hihetetlen erők tépték szét. Az egyik öreg matrózunk esküszik, hogy ez csak egy [COLOR_WARNING_TEXT]óriáspolip[COLOR_REVERT] lehetett.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GOODY_ORCA_SCHOOL</Tag>
@@ -780,5 +855,6 @@
 		<Portuguese>Milorde, os destroços de um navio naufragado interessaram a algumas [COLOR_WARNING_TEXT]orcas[COLOR_REVERT]. Vários deles estão nadando ao redor do nosso navio, mas ainda não atacaram.</Portuguese>
 		<German>Milord, die treibenden Wrackteile eines gesunkenen Schiffes haben einige [COLOR_WARNING_TEXT]Orcas[COLOR_REVERT] angelockt. Mehrere von ihnen umkreisen unser Schiff, allerdings ohne uns anzugreifen.</German>
 		<Russian>Милорд, обломки затонувшего корабля заинтересовали [COLOR_WARNING_TEXT]косаток[COLOR_REVERT]. Несколько из них плавает вокруг нашего корабля, но пока не напали.</Russian>
+		<Hungarian>Uram, egy elsüllyedt hajó törmelékei felkeltették néhány [COLOR_WARNING_TEXT]orka[COLOR_REVERT] érdeklődését. Többen közülük a hajónk körül úszkálnak, de még nem támadtak.</Hungarian>
 	</TEXT>
 </Civ4GameText>
