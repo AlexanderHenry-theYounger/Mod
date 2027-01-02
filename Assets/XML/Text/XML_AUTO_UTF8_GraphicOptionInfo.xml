@@ -9,6 +9,7 @@
 		<Italian>Effetti disattivati</Italian>
 		<Spanish>Efectos desactivados</Spanish>
 		<Russian>Отключить эффекты</Russian>
+		<Hungarian>Hatások Letiltva</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GRAPHICOPTION_EFFECTS_DISABLED_HELP</Tag>
@@ -19,6 +20,7 @@
 		<Italian>Disattiva effetti particellari</Italian>
 		<Spanish>Desactiva los efectos de partículas.</Spanish>
 		<Russian>Взрывы, шлейфы, дым...</Russian>
+		<Hungarian>Részecske hatások kikapcsolása</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GRAPHICOPTION_FULLSCREEN</Tag>
@@ -29,6 +31,7 @@
 		<Italian>Modalità a schermo intero</Italian>
 		<Spanish>Modo pantalla completa</Spanish>
 		<Russian>Полноэкранный режим</Russian>
+		<Hungarian>Teljesképernyős Mód</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GRAPHICOPTION_FULLSCREEN_HELP</Tag>
@@ -39,6 +42,7 @@
 		<Italian>Se non selezionata, il gioco verrà avviato in una finestra.</Italian>
 		<Spanish>El juego se ejecutará en una ventana cuando no se indique lo contrario.</Spanish>
 		<Russian>Если не активно, игра будет работать в оконном режиме</Russian>
+		<Hungarian>A játék ablakban fog futni, ha nincs bekapcsolva.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GRAPHICOPTION_GLOBE_VIEW_BUILDINGS_DISABLED</Tag>
@@ -49,6 +53,7 @@
 		<Italian>Edifici disattivati nella visuale globale</Italian>
 		<Spanish>Edificios desactivados en vista global</Spanish>
 		<Russian>Без построек на карте</Russian>
+		<Hungarian>Földgömbnézeti Épületek Kikapcsolva</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GRAPHICOPTION_GLOBE_VIEW_BUILDINGS_DISABLED_HELP</Tag>
@@ -59,6 +64,7 @@
 		<Italian>I modelli degli edifici non verranno mostrati nella visuale globale</Italian>
 		<Spanish>Los modelos de los edificios no se mostrarán en la vista global.</Spanish>
 		<Russian>Здания, построенные в колониях, не будут отображаться на глобальной карте</Russian>
+		<Hungarian>Az épületmodellek nem jelennek meg a Földgömbnézetben</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GRAPHICOPTION_HIRES_TERRAIN</Tag>
@@ -69,6 +75,7 @@
 		<Italian>Dettaglio alto del terreno</Italian>
 		<Spanish>Detalle del terreno alto</Spanish>
 		<Russian>Высокая детализация местности</Russian>
+		<Hungarian>Nagyfelbontású Terep</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GRAPHICOPTION_HIRES_TERRAIN_HELP</Tag>
@@ -79,6 +86,7 @@
 		<Italian>Verrà utilizzato un dettaglio alto del terreno</Italian>
 		<Spanish>Se usará un nivel de detalle del terreno más alto</Spanish>
 		<Russian>При активации будет использоваться высокая детализация рельефа</Russian>
+		<Hungarian>Magas részletességű terep lesz használva</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GRAPHICOPTION_LOWRES_TEXTURES</Tag>
@@ -89,6 +97,7 @@
 		<Italian>Texture a bassa risoluzione</Italian>
 		<Spanish>Texturas de baja resolución</Spanish>
 		<Russian>Текстуры низкого качества</Russian>
+		<Hungarian>Alacsonyfelbontású Terep</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GRAPHICOPTION_LOWRES_TEXTURES_HELP</Tag>
@@ -99,6 +108,7 @@
 		<Italian>Verranno utilizzate delle texture a risoluzione minore</Italian>
 		<Spanish>Se utilizarán texturas de inferior resolución.</Spanish>
 		<Russian>При активации будут использоваться текстуры с более низким разрешением</Russian>
+		<Hungarian>Kis részletességű terep lesz használva</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GRAPHICOPTION_NO_MOVIES</Tag>
@@ -109,6 +119,7 @@
 		<Italian>Nessun filmato</Italian>
 		<Spanish>Sin películas</Spanish>
 		<Russian>Без роликов</Russian>
+		<Hungarian>Nincsenek Filmek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GRAPHICOPTION_NO_MOVIES_HELP</Tag>
@@ -119,6 +130,7 @@
 		<Italian>Salta i filmati di introduzione, rivoluzione e vittoria</Italian>
 		<Spanish>Se salta las películas de introducción, revolución y victoria</Spanish>
 		<Russian>Анимированные ролики в начале игры, при провозглашении революции и после победы будут отключены</Russian>
+		<Hungarian>A bevezetés, a forradalom és a győzelmi filmek kihagyás</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GRAPHIC_OPTION_FROZEN_ANIMATIONS</Tag>
@@ -129,6 +141,7 @@
 		<Italian>Animazioni bloccate</Italian>
 		<Spanish>Animaciones estáticas</Spanish>
 		<Russian>Отключить анимацию</Russian>
+		<Hungarian>Animációk Kikapcsolása</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_GRAPHIC_OPTION_FROZEN_ANIMATIONS_HELP</Tag>
@@ -139,6 +152,7 @@
 		<Italian>Nessuna animazione di unità e miglioramenti</Italian>
 		<Spanish>Sin animaciones ni mejoras de unidades</Spanish>
 		<Russian>Анимация юнитов и улучшений ландшафта будет отключена</Russian>
+		<Hungarian>Nincs egység és fejlesztés animáció</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PLAYER_OPTION_NO_COMBAT_ZOOM</Tag>
@@ -149,6 +163,7 @@
 		<Italian>Nessuno zoom in combattimento</Italian>
 		<Spanish>Sin zoom de combate</Spanish>
 		<Russian>Отключить боевую камеру</Russian>
+		<Hungarian>Nincs Harci Ráközelítés</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PLAYER_OPTION_NO_COMBAT_ZOOM_HELP</Tag>
@@ -159,6 +174,7 @@
 		<Italian>Disattiva lo zoom della visuale durante i combattimenti</Italian>
 		<Spanish>La cámara no se acerca durante el combate.</Spanish>
 		<Russian>Во время сражений камера не будет приближать поле боя</Russian>
+		<Hungarian>Nincs kamera nagyítás a harc során</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PLAYER_OPTION_NO_ENEMY_GLOW</Tag>
@@ -169,6 +185,7 @@
 		<Italian>Non evidenziare il nemico</Italian>
 		<Spanish>Sin brillo enemigo</Spanish>
 		<Russian>Без подсветки противника</Russian>
+		<Hungarian>Nincs Ellenség Kiemelés</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PLAYER_OPTION_NO_ENEMY_GLOW_HELP</Tag>
@@ -179,6 +196,7 @@
 		<Italian>Le unità nemiche nel tuo territorio non vengono segnalate sulla mappa.</Italian>
 		<Spanish>Las unidades enemigas en vuestro territorio no aparecen resaltadas en el mapa</Spanish>
 		<Russian>Вражеские юниты на вашей территории не будут выделяться</Russian>
+		<Hungarian>Az ellenséges egységek a területeden nincsenek kiemelve a térképen</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PLAYER_OPTION_SHOW_HEALTH_BARS</Tag>
@@ -189,6 +207,7 @@
 		<Italian>Mostra le barre della salute</Italian>
 		<Spanish>Mostrar barras de salud</Spanish>
 		<Russian>Показать панель здоровья</Russian>
+		<Hungarian>Életerő Sávok Megjelenítése</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PLAYER_OPTION_SHOW_HEALTH_BARS_HELP</Tag>
@@ -199,5 +218,6 @@
 		<Italian>Mostra la barra dell'energia delle unità</Italian>
 		<Spanish>Mostrar barras de Salud de las unidades.</Spanish>
 		<Russian>Если активно, над юнитами будет показана полоса здоровья</Russian>
+		<Hungarian>Az egységek életerő sávjainak mutatása</Hungarian>
 	</TEXT>
 </Civ4GameText>
